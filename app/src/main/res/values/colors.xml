@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="list_item_background">#EEEEEE</color>
+    <color name="background_color">#D3D3D3</color>
+    <color name="text_color_blue">#0D47A1</color>
+
+    <!-- Dialog Colors from Image -->
+    <color name="dialog_background_pink">#FFC1E0</color>
+    <color name="dialog_text_green">#00E676</color>
+    <color name="dialog_button_red">#FF0000</color>
+</resources>
